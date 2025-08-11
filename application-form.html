@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form - ClearPath Health Cover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img src="logo.jpg" alt="ClearPath Health Cover Logo" id="company-logo"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company-details.html">Company Details</a></li>
+                <li><a href="insurance-packages.html" class="active">Insurance Packages</a></li> 
+                <li><a href="data-insights.html" class="active">Data & Insights</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h1>Application for <span id="applying-for-plan-name">Selected Plan</span></h1>
+            <p>Please fill out the details below to apply for your chosen health cover plan.</p>
+        </section>
+
+        <section class="application-form-container">
+            <form id="insuranceApplicationForm">
+                <h2>Personal Information</h2>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dateOfBirth">Date of Birth</label>
+                        <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <h2>Address Details</h2>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="streetAddress">Street Address</label>
+                        <input type="text" id="streetAddress" name="streetAddress" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City/Suburb</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="state">State</label>
+                        <input type="text" id="state" name="state" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="postcode">Postcode</label>
+                        <input type="text" id="postcode" name="postcode" pattern="[0-9]{4}" title="Enter a 4-digit postcode" required>
+                    </div>
+                </div>
+
+                <h2>Health Information</h2>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="smokingHistory">Briefly describe your history with smoking (e.g., current smoker, former smoker, never smoked but affected by passive smoke):</label>
+                        <textarea id="smokingHistory" name="smokingHistory" rows="4" required></textarea>
+                    </div>
+                     <div class="form-group full-width">
+                        <label for="healthIssues">Do you have any existing health issues related to smoking? (If yes, please briefly describe. If no, write "None")</label>
+                        <textarea id="healthIssues" name="healthIssues" rows="4" required></textarea>
+                    </div>
+                </div>
+                
+                <input type="hidden" id="selectedPlanName" name="selectedPlanName">
+
+                <div class="form-submit-button">
+                    <button type="submit" class="cta-button">Proceed to Review Application</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; ClearPath Health Cover. Made By jones and Ritvik.</p>
+    </footer>
+
+    <div id="liveChatWidget" class="chat-widget">
+        <div class="chat-header"><span>ClearPath Live Chat</span><button id="closeChatButton" class="close-chat-button" aria-label="Close Chat">&times;</button></div>
+        <div id="chatMessages" class="chat-messages-area"></div>
+        <div class="chat-input-area"><input type="text" id="chatInput" class="chat-input-field" placeholder="Type your message..."><button id="sendChatButton" class="send-chat-button">Send</button></div>
+    </div>
+    <script src="script.js"></script>
+    <button id="floatingChatIconButton" class="floating-chat-icon" aria-label="Open Live Chat">
+        <img src="live-chat-icon.png" alt="Live Chat">
+    </button>
+    
+    <div id="liveChatWidget" class="chat-widget">
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Custom Quote - ClearPath Health Cover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img src="logo.jpg" alt="ClearPath Health Cover Logo" id="company-logo"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company-details.html">Company Details</a></li>
+                <li><a href="insurance-packages.html" class="active">Insurance Packages</a></li> 
+                <li><a href="data-insights.html" class="active">Data & Insights</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h1>Request a Custom Insurance Quote</h1>
+            <p>Tell us about your specific needs, and we'll work on crafting a personalized quote for you.</p>
+        </section>
+
+        <section class="application-form-container"> <form id="customQuoteRequestForm">
+                <h2>Your Details</h2>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="quoteFullName">Full Name</label>
+                        <input type="text" id="quoteFullName" name="quoteFullName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteEmail">Email Address</label>
+                        <input type="email" id="quoteEmail" name="quoteEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quotePhone">Phone Number</label>
+                        <input type="tel" id="quotePhone" name="quotePhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteDateOfBirth">Date of Birth</label>
+                        <input type="date" id="quoteDateOfBirth" name="quoteDateOfBirth" required>
+                    </div>
+                </div>
+
+                <h2>Coverage Needs</h2>
+                <div class="form-grid">
+                    <div class="form-group full-width">
+                        <label for="quoteSmokingHistory">Briefly describe your history with smoking or exposure:</label>
+                        <textarea id="quoteSmokingHistory" name="quoteSmokingHistory" rows="4" required></textarea>
+                    </div>
+                     <div class="form-group full-width">
+                        <label for="quoteHealthConcerns">Specific health concerns or conditions you'd like coverage for:</label>
+                        <textarea id="quoteHealthConcerns" name="quoteHealthConcerns" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="quoteSpecificNeeds">Any particular coverage needs or preferences (e.g., specific treatments, hospital preferences, desired coverage level):</label>
+                        <textarea id="quoteSpecificNeeds" name="quoteSpecificNeeds" rows="5"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="quoteBudget">Preferred Monthly Budget (Optional)</label>
+                        <input type="text" id="quoteBudget" name="quoteBudget" placeholder="e.g., $80 - $150">
+                    </div>
+                </div>
+                
+                <div class="form-submit-button">
+                    <button type="submit" class="cta-button">Submit Custom Quote Request</button>
+                </div>
+                 <p class="functional-note form-functional-note">(Note: This is for quote requests. A ClearPath representative will contact you to discuss your needs and provide a personalized quote.)</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;  ClearPath Health Cover. Made By jones and Ritvik.</p>
+    </footer>
+
+    <div id="liveChatWidget" class="chat-widget">
+        <div class="chat-header"><span>ClearPath Live Chat</span><button id="closeChatButton" class="close-chat-button" aria-label="Close Chat">&times;</button></div>
+        <div id="chatMessages" class="chat-messages-area"></div>
+        <div class="chat-input-area"><input type="text" id="chatInput" class="chat-input-field" placeholder="Type your message..."><button id="sendChatButton" class="send-chat-button">Send</button></div>
+    </div>
+    <script src="script.js"></script>
+    <button id="floatingChatIconButton" class="floating-chat-icon" aria-label="Open Live Chat">
+        <img src="live-chat-icon.png" alt="Live Chat">
+    </button>
+    
+    <div id="liveChatWidget" class="chat-widget">
+        </div>
+    <script src="script.js"></script>
+    </body>
+    </html>
+</body>
+</html>

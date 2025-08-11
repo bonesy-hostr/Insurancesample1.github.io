@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Insights - ClearPath Health Cover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img src="logo.jpg" alt="ClearPath Health Cover Logo" id="company-logo"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company-details.html">Company Details</a></li>
+                <li><a href="insurance-packages.html">Insurance Packages</a></li>
+                <li><a href="data-insights.html" class="active">Data & Insights</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h1>Smoking-Related Health Data & Insights</h1>
+            <p>Access valuable data and visualizations concerning health trends related to smoking and its impact.</p>
+        </section>
+
+        <section class="detailed-feature-section">
+            <h2>Smoking-Related Health Data Visualizations</h2>
+            <p>Below you will find interactive graphs and charts illustrating various aspects of smoking's impact on health. These visualizations aim to provide clear insights into the data.</p>
+            <div id="graphs-placeholder" style="text-align: center; padding: 50px; background-color: #f0f0f0; border-radius: 12px; border: 1px dashed #ccc; color: #555;">
+                <h3>Graph</h3>
+                <p><img src="Graph 1.png"><img src="Graph 2.png"><img src="graph4.png"><img src="graph 5.png"></p>
+            </div>
+        </section>
+
+        <section class="detailed-feature-section">
+            <h2>Downloadable Data</h2>
+            <p>For those who wish to conduct their own analysis, we provide a sample dataset in CSV format related to general health trends and smoking. Please note this is for illustrative purposes and does not contain sensitive personal data.</p>
+            <div class="form-submit-button">
+                <a href="smoking_health_data_final.csv" download="smoking_health_data_final.csv" class="cta-button">Download Health Data (CSV)</a>
+            </div>
+            <p class="functional-note form-functional-note"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;  ClearPath Health Cover. Made By jones and Ritvik.</p>
+    </footer>
+
+    <div id="liveChatWidget" class="chat-widget">
+        <div class="chat-header"><span>ClearPath Live Chat</span><button id="closeChatButton" class="close-chat-button" aria-label="Close Chat">&times;</button></div>
+        <div id="chatMessages" class="chat-messages-area"></div>
+        <div class="chat-input-area"><input type="text" id="chatInput" class="chat-input-field" placeholder="Type your message..."><button id="sendChatButton" class="send-chat-button">Send</button></div>
+    </div>
+    <script src="script.js"></script>
+    <button id="floatingChatIconButton" class="floating-chat-icon" aria-label="Open Live Chat">
+        <img src="live-chat-icon.png" alt="Live Chat">
+    </button>
+</body>
+</html>

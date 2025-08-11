@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ClearPath Health Cover</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img src="logo.jpg" alt="ClearPath Health Cover Logo" id="company-logo"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="company-details.html">Company Details</a></li>
+                <li><a href="insurance-packages.html">Insurance Packages</a></li>
+                <li><a href="data-insights.html" class="active">Data & Insights</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <h1>Get in Touch</h1>
+            <p>We're here to help and answer any questions you might have. Reach out to us through your preferred method below.</p>
+        </section>
+
+        <section class="contact-details-options">
+            <div class="contact-methods-grid">
+                <div class="contact-method-card">
+                    <img src="email.svg" alt="Email Icon" class="contact-icon"> <h3>Email Us</h3>
+                    <p>For support, inquiries, or assistance, please send us an email. We aim to respond within 24 business hours.</p>
+                    <p class="email-address">
+                        <a href="mailto:Support@Clearpath.com">Support@Clearpath.com</a>
+                    </p>
+                </div>
+
+                <div class="contact-method-card">
+                    <img src="chat.svg" alt="Chat Icon" class="contact-icon"> <h3>Live Chat</h3>
+                    <p>Need a quick answer? Our support team is available via live chat during business hours for immediate assistance.</p>
+                    <button type="button" class="cta-button live-chat-button">Start Live Chat</button>
+                    <p class="functional-note">(Note: Live chat may not always be fuctional.)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="request-form-section">
+            <h2>Submit a Request or Inquiry</h2>
+            <p>If you have a specific request, detailed question, or feedback, please use the form below. We'll direct your message to the right team member.</p>
+            <form id="contact-request-form" method="POST" action="#">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="fullName" placeholder="e.g., Jane Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="e.g., jane.doe@example.com" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="e.g., Inquiry about Basic Health Shield" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Your Message / Request</label>
+                        <textarea id="message" name="message" rows="7" placeholder="Please describe your request or question in detail..." required></textarea>
+                    </div>
+                </div>
+                <div class="form-submit-button">
+                    <button type="submit" class="cta-button">Send Request</button>
+                </div>
+                <p class="functional-note form-functional-note">(Note: Responses may take 2-3 business days.)</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;  ClearPath Health Cover. Made By jones and Ritvik.</p>
+    </footer>
+    <div id="liveChatWidget" class="chat-widget">
+        <div class="chat-header">
+            <span>ClearPath Live Chat</span>
+            <button id="closeChatButton" class="close-chat-button" aria-label="Close Chat">&times;</button>
+        </div>
+        <div id="chatMessages" class="chat-messages-area">
+            </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" class="chat-input-field" placeholder="Type your message...">
+            <button id="sendChatButton" class="send-chat-button">Send</button>
+        </div>
+    </div>
+    <script src="script.js"></script> </body> </html>
+    <button id="floatingChatIconButton" class="floating-chat-icon" aria-label="Open Live Chat">
+        <img src="live-chat-icon.png" alt="Live Chat">
+    </button>
+    
+    <div id="liveChatWidget" class="chat-widget">
+        </div>
+    <script src="script.js"></script>
+    </body>
+</html>
